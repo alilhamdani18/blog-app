@@ -22,7 +22,7 @@
             <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900 dark:text-gray-100">
                     <div class="flex items-center justify-between mb-5">
-                        <h3 class="text-lg md:text-2xl font-semibold">Your Notes</h3>
+                        <h3 class="text-lg md:text-2xl font-semibold">Your Blogs</h3>
                         <a href="{{ route('posts.create') }}">
                             <x-success-button>{{ __('Create Note') }}</x-success-button>
                         </a>

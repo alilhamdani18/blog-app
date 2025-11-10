@@ -23,6 +23,9 @@
         <main class="bg-gradient-to-tl p-2 lg:p-8 min-h-screen flex flex-col from-slate-800 to-indigo-900">
             @yield('content')
         </main>
+        <footer>
+            @yield('footer')
+        </footer>
 
         @if (Route::has('login'))
             <div class="h-14.5 hidden lg:block"></div>

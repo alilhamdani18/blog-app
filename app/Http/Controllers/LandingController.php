@@ -67,7 +67,9 @@ class LandingController extends Controller
             ],
             
         ];
-        return view('landing.index', compact('posts', 'features', 'categories'));
+
+        $articles = Post::latest()->take(3)->get();
+        return view('landing.index', compact('posts', 'features', 'categories', 'articles'));
     }
 
 }
