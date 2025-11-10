@@ -20,7 +20,7 @@
         @endif
     </head>
     <body>
-        <main class="bg-gradient-to-tl p-6 lg:p-8 min-h-screen flex flex-col from-slate-800 to-indigo-900">
+        <main class="bg-gradient-to-tl p-2 lg:p-8 min-h-screen flex flex-col from-slate-800 to-indigo-900">
             @yield('content')
         </main>
 

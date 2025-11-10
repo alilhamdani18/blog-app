@@ -15,7 +15,8 @@ class PostController extends Controller
      */
     public function index()
     {
-        $posts = Post::all();
+        $user_id = Auth::user()->id;
+        $posts = Post::where('user_id', $user_id)->get();
         return view('dashboard', compact('posts'));
     }
 

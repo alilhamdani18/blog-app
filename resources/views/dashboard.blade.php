@@ -35,7 +35,7 @@
                                     <div class="flex justify-between items-center mb-4">
                                         <div class="hidden">
                                             bg-blue-600 bg-green-600 bg-orange-600 text-blue-600 text-green-600
-                                            text-orange-600
+                                            text-orange-600 bg-pink-600
                                             {{-- Tambahkan semua kombinasi warna dan shade (misalnya bg-blue-500) jika Anda menggunakannya --}}
                                         </div>
                                         <span

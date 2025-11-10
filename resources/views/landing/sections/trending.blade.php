@@ -1,15 +1,15 @@
 <section>
-    <div class="w-full mx-auto lg:max-w-5xl max-w-[335px]">
+    <div class="w-full mx-auto lg:max-w-5xl px-6">
         <h1 class="text-white font-bold text-xl md:text-3xl text-center">Latest Blog <span
                 class="text-sky-400">Laravel</span></h1>
         {{-- Blog Card --}}
-        <div class="flex justify-between items-start mt-8 gap-4">
+        <div class="md:flex justify-between items-start mt-8 gap-4">
             @foreach ($posts as $post)
                 <div class="flex flex-1">
                     <img src="{{ asset('storage/' . $post->image) }}" alt="Gambar Blog"
-                        class="max-h-72 w-full object-cover object-top rounded-md">
+                        class="max-h-72 w-full object-cover object-top rounded-md shadow-lg hover:shadow-2xl hover:shadow-sky-500/70 transition-all duration-300 hover:cursor-pointer overflow-hidden">
                 </div>
-                <div class="flex flex-1 flex-col rounded-lg px-4">
+                <div class="flex flex-1 flex-col rounded-lg py-4 md:py-0 px-0 md:px-4">
                     <div class="mb-4">
                         <span
                             class="inline-block {{ $post->category->theme }} text-white text-xs px-2 py-1 rounded-full mb-2">
@@ -35,3 +35,4 @@
         </div>
     </div>
 </section>
+
