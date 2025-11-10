@@ -76,3 +76,14 @@
         </div>
     </div>
 </x-app-layout>
+
+<script>
+    document.getElementById('title').addEventListener('input', function() {
+        const title = this.value;
+        const slug = title.toLowerCase()
+            .replace(/[^a-z0-9\s-]/g, '') 
+            .replace(/\s+/g, '-') 
+            .replace(/-+/g, '-'); 
+        document.getElementById('slug').value = slug;
+    });
+</script>

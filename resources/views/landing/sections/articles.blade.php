@@ -5,7 +5,7 @@
         {{-- Blog Card --}}
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-5">
             @foreach ($articles as $article)
-                <div class="px-4">
+                <div class="px-4 mb-6 md:mb-0">
                     @if ($article->image)
                         <img src="{{ asset('storage/' . $article->image) }}" alt="{{ $article->title }}"
                             class="w-full h-48 object-cover object-top rounded-lg shadow-lg hover:shadow-2xl hover:shadow-sky-500/70 transition-all duration-300 hover:cursor-pointer overflow-hidden">
@@ -24,8 +24,8 @@
                                 <span class="block text-gray-400 text-sm">
                                     {{ $article->updated_at->diffForHumans() }}</span>
                             </div>
-                            <a href=""
-                                class="text-sky-600 font-bold text-lg md:text-xl mb-2 leading-6 line-clamp-2 text-ellipsis flex-grow hover:underline">
+                            <a href="{{ route('posts.show', $article) }}"
+                                class="text-sky-500 font-bold text-lg md:text-xl mb-2 leading-6 line-clamp-2 text-ellipsis flex-grow hover:underline">
                                 {{ $article->title }}</a>
                             <p class="text-gray-300 mb-4 line-clamp-3 text-ellipsis flex-grow">{{ $article->content }}
                             </p>

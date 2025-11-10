@@ -28,5 +28,21 @@ class CategorySeeder extends Seeder
             'theme' => 'bg-orange-600',
             'description' => 'Posts sharing travel experiences and destination guides.',
         ]);
+        Category::factory()->create([
+            'name' => 'Food',
+            'theme' => 'bg-red-600',
+            'description' => 'Posts about recipes, food reviews, and culinary tips.',
+        ]);
+        Category::factory()->create([
+            'name' => 'Fashion',
+            'theme' => 'bg-pink-600',
+            'description' => 'Posts on the latest fashion trends and style advice.',
+        ]);
+        Category::factory()->create([
+            'name' => 'Business',
+            'theme' => 'bg-yellow-600',
+            'description' => 'Posts covering business news, entrepreneurship, and market trends.',
+        ]); 
+
     }
 }

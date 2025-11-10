@@ -1,5 +1,5 @@
 <footer>
-    <div class="bg-indigo-900 text-slate-200 py-6">
+    <div class="bg-indigo-900 text-slate-200 py-6 border-t border-indigo-400">
         <div class="max-w-5xl mx-auto px-4">
             <div class="flex flex-col lg:flex-row justify-between items-start gap-12">
                 <div class="flex basis-2/4 gap-8">

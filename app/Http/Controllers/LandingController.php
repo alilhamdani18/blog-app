@@ -28,41 +28,34 @@ class LandingController extends Controller
                 'title' => 'Akses Mudah',
                 'description' => 'Nikmati akses mudah ke konten kami kapan saja dan di mana saja.'
             ],
-        ];
+        ]; 
         $categories = [
             [
                 'name' => 'Technology',
-                'slug' => 'technology',
                 'theme' => 'bg-cyan-600'
             ],
             [
                 'name' => 'Health',
-                'slug' => 'health',
                 'theme' => 'bg-green-600'
             ],
             [
                 'name' => 'Travel',
-                'slug' => 'travel',
                 'theme' => 'bg-orange-600'
             ],
             [
                 'name' => 'Food',
-                'slug' => 'food',
                 'theme' => 'bg-rose-600'
             ],
             [
                 'name' => 'Fashion',
-                'slug' => 'fashion',
                 'theme' => 'bg-teal-600'
             ],
             [
                 'name' => 'Business',
-                'slug' => 'business',
                 'theme' => 'bg-indigo-600'
             ],
             [
                 'name' => 'Politics',
-                'slug' => 'politics',
                 'theme' => 'bg-pink-600'
             ],
             
@@ -70,6 +63,11 @@ class LandingController extends Controller
 
         $articles = Post::latest()->take(3)->get();
         return view('landing.index', compact('posts', 'features', 'categories', 'articles'));
+    }
+
+    public function show(Post $post)
+    {
+        return view('landing.detail-post', compact('post'));
     }
 
 }

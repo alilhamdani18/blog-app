@@ -1,7 +1,7 @@
 <section class="max-w-7xl mx-auto min-h-[50vh] flex items-center justify-center py-8 mt-6">
     <div class="w-full lg:max-w-5xl">
         <h2 class="font-bold text-lg md:text-3xl text-center text-white mb-5">Our <span
-                class="text-sky-500">Features</span></h2>
+                class="text-sky-400">Features</span></h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             @foreach ($features as $feature)
                 <div
@@ -14,7 +14,7 @@
         </div>
 
         {{-- Kategori --}}
-        <h2 class="font-bold text-lg md:text-2xl text-center text-white mb-6 mt-5">Jelajahi Berbagai Kategori <span class="text-sky-600">Blog Kami</span></h2>
+        <h2 class="font-bold text-lg md:text-2xl text-center text-white mb-6 mt-5">Jelajahi Berbagai Kategori <span class="text-sky-400">Blog Kami</span></h2>
         <div class="flex px-4 md:px-12 gap-4 justify-center items-center mx-auto flex-wrap">
             @foreach ($categories as $category)
                 <div class="hidden">

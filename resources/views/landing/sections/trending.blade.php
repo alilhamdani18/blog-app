@@ -1,5 +1,5 @@
 <section>
-    <div class="w-full mx-auto lg:max-w-5xl px-6">
+    <div class="w-full mx-auto lg:max-w-5xl px-6 md:px-2">
         <h1 class="text-white font-bold text-xl md:text-3xl text-center">Latest Blog <span
                 class="text-sky-400">Laravel</span></h1>
         {{-- Blog Card --}}
@@ -9,7 +9,7 @@
                     <img src="{{ asset('storage/' . $post->image) }}" alt="Gambar Blog"
                         class="max-h-64 w-full object-cover object-top rounded-md shadow-lg hover:shadow-2xl hover:shadow-sky-500/70 transition-all duration-300 hover:cursor-pointer overflow-hidden">
                 </div>
-                <div class="flex flex-1 flex-col rounded-lg py-4 md:py-0 px-0 md:px-12">
+                <div class="flex flex-1 flex-col rounded-lg py-4 md:py-0 px-0 md:px-6">
                     <div class="mb-4">
                         <div class="flex justify-between items-center">
                             <span

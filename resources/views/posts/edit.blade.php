@@ -80,3 +80,14 @@
         </div>
     </div>
 </x-app-layout>
+
+<script>
+    document.getElementById('title').addEventListener('input', function() {
+        let title = this.value;
+        let slug = title.toLowerCase()
+            .replace(/[^a-z0-9\s-]/g, '') // Hapus karakter yang tidak diinginkan
+            .replace(/\s+/g, '-') // Ganti spasi dengan tanda hubung
+            .replace(/-+/g, '-'); // Hapus tanda hubung ganda
+        document.getElementById('slug').value = slug;
+    });
+</script>

@@ -36,8 +36,7 @@ class PostController extends Controller
     {
         $validated = $request->validate([
             'title' => 'required|string|min:5',
-            'slug' => 'required|string|min:5',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:5120',
             'content' => 'required|string',
             'category_id' => 'required|exists:categories,id',
         ]);
@@ -49,7 +48,6 @@ class PostController extends Controller
 
         Post::create([
             'title' => $validated['title'],
-            'slug' => $validated['slug'],
             'image' => $validated['image'],
             'author' => Auth::user()->name,
             'content' => $validated['content'],
@@ -88,7 +86,7 @@ class PostController extends Controller
             'title' => 'required|string|min:5',
             'slug' => 'required|string|min:5',
             'content' => 'required|string',
-            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:5120',
             'category_id' => 'required|exists:categories,id',
         ]);
         if ($request->hasFile('image')) {

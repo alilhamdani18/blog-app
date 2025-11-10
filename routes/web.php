@@ -13,6 +13,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
 });
 
 
+Route::get('/posts/{post}', [LandingController::class, 'show'])->name('posts.show');
+
 
 
 
